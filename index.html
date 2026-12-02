@@ -191,6 +191,64 @@ a {
     }
 }
 </style>
+/* HOBBIES & INTERESTS */
+
+.hobbies-section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.section-title {
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #777;
+    font-size: 16px;
+}
+
+.hobbies-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.hobby-card {
+    background: #ffffff;
+    padding: 30px 22px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+    border: 1px solid #eeeeee;
+}
+
+.hobby-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.hobby-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hobby-card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.hobby-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #666;
+}
+
 </head>
 
 <body>
@@ -347,6 +405,69 @@ a {
         </div>
     </div>
 </section>
+<!-- HOBBIES & INTERESTS SECTION -->
+<section id="hobbies" class="hobbies-section">
+
+    <div class="section-title">
+        <h2>Hobbies & Interests</h2>
+        <p>Things I enjoy doing in my free time.</p>
+    </div>
+
+    <div class="hobbies-container">
+
+        <div class="hobby-card">
+            <div class="hobby-icon">🚵</div>
+            <h3>Mountain Biking / Cycling</h3>
+            <p>
+                I enjoy mountain biking and cycling
+                because it gives me freedom, relaxation,
+                and an opportunity to explore new places.
+            </p>
+        </div>
+
+        <div class="hobby-card">
+            <div class="hobby-icon">🎮</div>
+            <h3>Online Gaming (CODM)</h3>
+            <p>
+                I enjoy playing Call of Duty Mobile.
+                It helps me develop teamwork, strategy,
+                focus, and quick decision-making.
+            </p>
+        </div>
+
+        <div class="hobby-card">
+            <div class="hobby-icon">🎬</div>
+            <h3>Watching Movies</h3>
+            <p>
+                I enjoy watching movies during my
+                free time for entertainment,
+                relaxation, and inspiration.
+            </p>
+        </div>
+
+        <div class="hobby-card">
+            <div class="hobby-icon">🌍</div>
+            <h3>Traveling / Exploring</h3>
+            <p>
+                I love discovering new places,
+                experiencing different environments,
+                and creating memorable experiences.
+            </p>
+        </div>
+
+        <div class="hobby-card">
+            <div class="hobby-icon">🚁</div>
+            <h3>Drone Piloting</h3>
+            <p>
+                I am interested in flying drones,
+                exploring aerial perspectives,
+                and learning about drone technology.
+            </p>
+        </div>
+
+    </div>
+</section>
+
 
 <!-- CONTACT -->
 <section id="contact">

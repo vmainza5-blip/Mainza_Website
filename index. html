@@ -273,29 +273,33 @@ a {
 </section>
 
 <!-- WORK EXPERIENCE -->
+
 <section id="experience">
-    <h2 class="section-title">Work Experience</h2>
+  <h2>Work Experience</h2>
 
-    <div class="card">
-        <h3>Waiter – Catering Services</h3>
-        <p><strong>Position:</strong> Waiter</p>
-        <ul>
-            <li>Served food and beverages to customers during events.</li>
-            <li>Provided friendly and respectful customer service.</li>
-            <li>Maintained cleanliness and organization.</li>
-            <li>Worked with other staff to ensure smooth service.</li>
-        </ul>
-    </div>
+  <div class="experience-card">
+    <h3>Driver – Water Refilling Station</h3>
+    <p>Previous Work Experience</p>
+    <ul>
+      <li>Delivered water products to customers.</li>
+      <li>Ensured safe and responsible handling of deliveries.</li>
+      <li>Maintained punctuality and good customer service.</li>
+      <li>Developed responsibility and time management skills.</li>
+    </ul>
+  </div>
 
-    <div class="card">
-        <h3>Driver – Water Refilling Station</h3>
-        <p><strong>Period:</strong> 2024 – 2025</p>
-        <ul>
-            <li>Delivered water products to customers.</li>
-            <li>Assisted in loading and unloading water containers.</li>
-            <li>Ensured timely and responsible deliveries.</li>
-            <li>Provided good customer service.</li>
-        </ul>
+  <div class="experience-card">
+    <h3>Waiter – Catering Service</h3>
+    <p>Previous Work Experience</p>
+    <ul>
+      <li>Assisted in serving food and beverages during events.</li>
+      <li>Provided assistance and good service to customers.</li>
+      <li>Worked with team members during catering operations.</li>
+      <li>Improved communication and teamwork skills.</li>
+    </ul>
+  </div>
+</section>
+
     </div>
 </section>
 

@@ -1,0 +1,366 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lorieje Mainza | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f3ed;
+    color: #40382f;
+    line-height: 1.7;
+}
+
+header {
+    background: #e8dfd2;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #514638;
+}
+
+nav a {
+    text-decoration: none;
+    color: #514638;
+    margin: 8px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a18462;
+}
+
+section {
+    padding: 65px 10%;
+}
+
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    min-height: 85vh;
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+.home-text {
+    flex: 1;
+    min-width: 260px;
+}
+
+.home-text h1 {
+    font-size: 42px;
+    color: #594a3c;
+}
+
+.home-text h2 {
+    font-size: 22px;
+    color: #9a8063;
+    margin: 10px 0;
+}
+
+.home-text p {
+    max-width: 550px;
+}
+
+.profile {
+    width: 260px;
+    height: 260px;
+    border-radius: 25px;
+    object-fit: cover;
+    border: 6px solid #e1d4c3;
+}
+
+/* Replace profile.png with your actual image filename */
+.profile {
+    display: block;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #9a8063;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.btn:hover {
+    background: #705b43;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    color: #594a3c;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: #fffdf9;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border-left: 5px solid #b49a7b;
+}
+
+.card h3 {
+    color: #80694f;
+    margin-bottom: 8px;
+}
+
+.card ul {
+    padding-left: 22px;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skill {
+    background: #e8dfd2;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.hobby-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+footer {
+    text-align: center;
+    background: #e8dfd2;
+    padding: 25px;
+    color: #594a3c;
+}
+
+a {
+    color: #80694f;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .home-text h1 {
+        font-size: 32px;
+    }
+
+    section {
+        padding: 45px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Lorieje Mainza</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#rotc">ROTC</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="home" id="home">
+
+    <div class="home-text">
+        <h2>Hello, Welcome to My Portfolio!</h2>
+        <h1>I'm Lorieje Mainza</h1>
+        <h2>BSMX Student</h2>
+
+        <p>
+            A dedicated and hardworking student of Cebu Technological
+            University who is passionate about learning, personal growth,
+            leadership, and developing new skills.
+        </p>
+
+        <a href="#about" class="btn">Learn More About Me</a>
+    </div>
+
+    <img src="profile.png" alt="Lorieje Mainza"
+         class="profile">
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="card">
+        <p>
+            My name is Lorieje Mainza, a second-year BSMX student
+            at Cebu Technological University. I am a responsible,
+            hardworking, and motivated individual who values
+            education, discipline, and personal development.
+            I enjoy learning new things and gaining experiences
+            that help me improve both personally and professionally.
+        </p>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+    <h2 class="section-title">Education</h2>
+
+    <div class="card">
+        <h3>Cebu Technological University</h3>
+        <p><strong>Course:</strong> BSMX</p>
+        <p><strong>Year Level:</strong> 2nd Year</p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2 class="section-title">My Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill">Electrical Installation</div>
+        <div class="skill">Communication</div>
+        <div class="skill">Teamwork</div>
+        <div class="skill">Leadership</div>
+        <div class="skill">Time Management</div>
+        <div class="skill">Problem Solving</div>
+        <div class="skill">Customer Service</div>
+        <div class="skill">Driving</div>
+    </div>
+</section>
+
+<!-- WORK EXPERIENCE -->
+<section id="experience">
+    <h2 class="section-title">Work Experience</h2>
+
+    <div class="card">
+        <h3>Waiter – Catering Services</h3>
+        <p><strong>Position:</strong> Waiter</p>
+        <ul>
+            <li>Served food and beverages to customers during events.</li>
+            <li>Provided friendly and respectful customer service.</li>
+            <li>Maintained cleanliness and organization.</li>
+            <li>Worked with other staff to ensure smooth service.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Driver – Water Refilling Station</h3>
+        <p><strong>Period:</strong> 2024 – 2025</p>
+        <ul>
+            <li>Delivered water products to customers.</li>
+            <li>Assisted in loading and unloading water containers.</li>
+            <li>Ensured timely and responsible deliveries.</li>
+            <li>Provided good customer service.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- ROTC EXPERIENCE -->
+<section id="rotc">
+    <h2 class="section-title">ROTC Experience</h2>
+
+    <div class="card">
+        <h3>Platoon Leader</h3>
+
+        <p><strong>Organization:</strong>
+        Reserve Officers' Training Corps (ROTC)</p>
+
+        <p><strong>Service Period:</strong> 2025 – 2026</p>
+
+        <p><strong>Position:</strong> Platoon Leader</p>
+
+        <p><strong>Responsibilities and Experience:</strong></p>
+
+        <ul>
+            <li>Led and guided platoon members.</li>
+            <li>Demonstrated discipline, responsibility, and leadership.</li>
+            <li>Encouraged teamwork and cooperation.</li>
+            <li>Helped maintain proper coordination among members.</li>
+            <li>Developed confidence and communication skills.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- HOBBIES -->
+<section id="hobbies">
+    <h2 class="section-title">My Hobbies</h2>
+
+    <div class="hobby-grid">
+        <div class="card">
+            <h3>Music</h3>
+            <p>Listening to Angels.</p>
+        </div>
+
+        <div class="card">
+            <h3>Sports</h3>
+            <p>Sepak Takraw, Volleyball, and Cycling.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="card">
+        <p><strong>Name:</strong> Lorieje Mainza</p>
+        <p><strong>Email:</strong>
+            <a href="mailto:lorieje471@gmail.com">
+                lorieje471@gmail.com
+            </a>
+        </p>
+        <p><strong>School:</strong> Cebu Technological University</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Lorieje Mainza | Personal Portfolio</p>
+    <p>Designed with dedication and passion.</p>
+</footer>
+
+</body>
+</html>
